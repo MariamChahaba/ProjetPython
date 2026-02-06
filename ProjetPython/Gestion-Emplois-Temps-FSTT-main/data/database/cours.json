@@ -1,0 +1,275 @@
+[
+    {
+        "id": 1,
+        "nom": "Analyse et fouille de données",
+        "filiere_id": 1,
+        "prof_id": 2,
+        "volume_horaire": 45
+    },
+    {
+        "id": 2,
+        "nom": "SYSTEMES ET RESEAUX",
+        "filiere_id": 1,
+        "prof_id": 2,
+        "volume_horaire": 45
+    },
+    {
+        "id": 3,
+        "nom": "ingénierie des données",
+        "filiere_id": 1,
+        "prof_id": 2,
+        "volume_horaire": 45
+    },
+    {
+        "id": 4,
+        "nom": "Innover, Entreprendre et Gestion ERP",
+        "filiere_id": 2,
+        "prof_id": 3,
+        "volume_horaire": 45
+    },
+    {
+        "id": 5,
+        "nom": "Dev Mobile et Edge Computing",
+        "filiere_id": 2,
+        "prof_id": 3,
+        "volume_horaire": 45
+    },
+    {
+        "id": 6,
+        "nom": "Dév Web Back end Python",
+        "filiere_id": 2,
+        "prof_id": 3,
+        "volume_horaire": 45
+    },
+    {
+        "id": 7,
+        "nom": "Régression – Anova",
+        "filiere_id": 3,
+        "prof_id": 4,
+        "volume_horaire": 45
+    },
+    {
+        "id": 8,
+        "nom": "Analyse des données et Data Mining",
+        "filiere_id": 3,
+        "prof_id": 4,
+        "volume_horaire": 45
+    },
+    {
+        "id": 9,
+        "nom": "Intelligence Artificielle",
+        "filiere_id": 3,
+        "prof_id": 4,
+        "volume_horaire": 45
+    },
+    {
+        "id": 10,
+        "nom": "Analyse et calcul des structures",
+        "filiere_id": 4,
+        "prof_id": 9,
+        "volume_horaire": 45
+    },
+    {
+        "id": 11,
+        "nom": "Electricité du bâtiment",
+        "filiere_id": 4,
+        "prof_id": 9,
+        "volume_horaire": 45
+    },
+    {
+        "id": 12,
+        "nom": "Hydraulique et Assainissement",
+        "filiere_id": 4,
+        "prof_id": 9,
+        "volume_horaire": 45
+    },
+    {
+        "id": 13,
+        "nom": "Photovoltaïque / Energie Solaire",
+        "filiere_id": 5,
+        "prof_id": 10,
+        "volume_horaire": 45
+    },
+    {
+        "id": 14,
+        "nom": "Energie Eolienne",
+        "filiere_id": 5,
+        "prof_id": 10,
+        "volume_horaire": 45
+    },
+    {
+        "id": 15,
+        "nom": "Maintenance et fiabilité",
+        "filiere_id": 5,
+        "prof_id": 10,
+        "volume_horaire": 45
+    },
+    {
+        "id": 16,
+        "nom": "Ecologie appliquée",
+        "filiere_id": 6,
+        "prof_id": 11,
+        "volume_horaire": 45
+    },
+    {
+        "id": 17,
+        "nom": "Physiologie Animale",
+        "filiere_id": 6,
+        "prof_id": 11,
+        "volume_horaire": 45
+    },
+    {
+        "id": 18,
+        "nom": "Biotechnologie Animale",
+        "filiere_id": 6,
+        "prof_id": 11,
+        "volume_horaire": 45
+    },
+    {
+        "id": 19,
+        "nom": "Valorisation ressources végétales",
+        "filiere_id": 6,
+        "prof_id": 12,
+        "volume_horaire": 45
+    },
+    {
+        "id": 20,
+        "nom": "Physiologie végétale",
+        "filiere_id": 6,
+        "prof_id": 12,
+        "volume_horaire": 45
+    },
+    {
+        "id": 21,
+        "nom": "Biotechnologie végétale",
+        "filiere_id": 6,
+        "prof_id": 12,
+        "volume_horaire": 45
+    },
+    {
+        "id": 22,
+        "nom": "Matériaux et Industrie chimique",
+        "filiere_id": 7,
+        "prof_id": 13,
+        "volume_horaire": 45
+    },
+    {
+        "id": 23,
+        "nom": "Procédés de Dépollution",
+        "filiere_id": 7,
+        "prof_id": 13,
+        "volume_horaire": 45
+    },
+    {
+        "id": 24,
+        "nom": "Valorisation des Ressources",
+        "filiere_id": 7,
+        "prof_id": 13,
+        "volume_horaire": 45
+    },
+    {
+        "id": 25,
+        "nom": "Management du projet",
+        "filiere_id": 8,
+        "prof_id": 14,
+        "volume_horaire": 45
+    },
+    {
+        "id": 26,
+        "nom": "Microprocesseur et microcontrôleur",
+        "filiere_id": 8,
+        "prof_id": 14,
+        "volume_horaire": 45
+    },
+    {
+        "id": 27,
+        "nom": "Réseaux et base de données",
+        "filiere_id": 8,
+        "prof_id": 14,
+        "volume_horaire": 45
+    },
+    {
+        "id": 28,
+        "nom": "Equations Différentielles",
+        "filiere_id": 9,
+        "prof_id": 15,
+        "volume_horaire": 45
+    },
+    {
+        "id": 29,
+        "nom": "Modélisation mathématique",
+        "filiere_id": 9,
+        "prof_id": 15,
+        "volume_horaire": 45
+    },
+    {
+        "id": 30,
+        "nom": "Intelligence Artificiel",
+        "filiere_id": 9,
+        "prof_id": 15,
+        "volume_horaire": 45
+    },
+    {
+        "id": 31,
+        "nom": "Techniques Séparatives",
+        "filiere_id": 10,
+        "prof_id": 16,
+        "volume_horaire": 45
+    },
+    {
+        "id": 32,
+        "nom": "Chimie et analyse des eaux",
+        "filiere_id": 10,
+        "prof_id": 16,
+        "volume_horaire": 45
+    },
+    {
+        "id": 33,
+        "nom": "Assurance qualité labos",
+        "filiere_id": 10,
+        "prof_id": 16,
+        "volume_horaire": 45
+    },
+    {
+        "id": 34,
+        "nom": "Risques géologiques",
+        "filiere_id": 11,
+        "prof_id": 17,
+        "volume_horaire": 45
+    },
+    {
+        "id": 35,
+        "nom": "Risques hydroclimatiques",
+        "filiere_id": 11,
+        "prof_id": 17,
+        "volume_horaire": 45
+    },
+    {
+        "id": 36,
+        "nom": "Risques naturels et aménagement",
+        "filiere_id": 11,
+        "prof_id": 17,
+        "volume_horaire": 45
+    },
+    {
+        "id": 37,
+        "nom": "Management de projet (GI)",
+        "filiere_id": 12,
+        "prof_id": 18,
+        "volume_horaire": 45
+    },
+    {
+        "id": 38,
+        "nom": "Optimisation des Systèmes",
+        "filiere_id": 12,
+        "prof_id": 18,
+        "volume_horaire": 45
+    },
+    {
+        "id": 39,
+        "nom": "Logistique et Supply Chain",
+        "filiere_id": 12,
+        "prof_id": 18,
+        "volume_horaire": 45
+    }
+]

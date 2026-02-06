@@ -1,0 +1,296 @@
+[
+    {
+        "id": 1,
+        "nom": "Amphi A",
+        "capacite": 200,
+        "equipements": [
+            1,
+            2
+        ],
+        "type": "Amphi"
+    },
+    {
+        "id": 2,
+        "nom": "Amphi B",
+        "capacite": 150,
+        "equipements": [
+            1
+        ],
+        "type": "Amphi"
+    },
+    {
+        "id": 3,
+        "nom": "Salle 101",
+        "capacite": 40,
+        "equipements": [
+            1,
+            3
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 4,
+        "nom": "Salle 102",
+        "capacite": 35,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 5,
+        "nom": "Labo Info 1",
+        "capacite": 25,
+        "equipements": [
+            1,
+            2,
+            4
+        ],
+        "type": "Labo"
+    },
+    {
+        "id": 6,
+        "nom": "Labo Info 2",
+        "capacite": 25,
+        "equipements": [
+            1,
+            2,
+            4
+        ],
+        "type": "Labo"
+    },
+    {
+        "id": 7,
+        "nom": "Salle 201",
+        "capacite": 50,
+        "equipements": [
+            1,
+            3
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 8,
+        "nom": "Salle 202",
+        "capacite": 50,
+        "equipements": [
+            1,
+            3
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 9,
+        "nom": "Salle 203",
+        "capacite": 50,
+        "equipements": [
+            1,
+            3
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 10,
+        "nom": "Salle 204",
+        "capacite": 50,
+        "equipements": [
+            1,
+            3
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 11,
+        "nom": "Salle 205",
+        "capacite": 50,
+        "equipements": [
+            1,
+            3
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 12,
+        "nom": "Salle 206",
+        "capacite": 50,
+        "equipements": [
+            1,
+            3
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 13,
+        "nom": "Salle C07",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 14,
+        "nom": "Salle E11",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 15,
+        "nom": "Salle D1-27",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 16,
+        "nom": "Salle E17",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 17,
+        "nom": "Salle F12",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 18,
+        "nom": "Amphi 5",
+        "capacite": 100,
+        "equipements": [
+            1,
+            2
+        ],
+        "type": "Amphi"
+    },
+    {
+        "id": 19,
+        "nom": "Salle F14",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 20,
+        "nom": "Salle E26",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 21,
+        "nom": "Salle B017",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 22,
+        "nom": "Salle C11",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 23,
+        "nom": "Salle INFO",
+        "capacite": 40,
+        "equipements": [
+            4
+        ],
+        "type": "Labo"
+    },
+    {
+        "id": 24,
+        "nom": "Amphi 3",
+        "capacite": 100,
+        "equipements": [
+            1,
+            2
+        ],
+        "type": "Amphi"
+    },
+    {
+        "id": 25,
+        "nom": "Salle E15",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 26,
+        "nom": "Salle E23",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 27,
+        "nom": "Salle F13",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 28,
+        "nom": "Amphi 4",
+        "capacite": 100,
+        "equipements": [
+            1,
+            2
+        ],
+        "type": "Amphi"
+    },
+    {
+        "id": 29,
+        "nom": "Salle E16",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 30,
+        "nom": "Salle C12",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    },
+    {
+        "id": 31,
+        "nom": "Salle F01",
+        "capacite": 40,
+        "equipements": [
+            1
+        ],
+        "type": "Salle"
+    }
+]

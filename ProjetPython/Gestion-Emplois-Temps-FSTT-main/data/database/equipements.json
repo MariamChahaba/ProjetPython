@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "nom": "Projecteur",
+        "etat": "disponible"
+    },
+    {
+        "id": 2,
+        "nom": "Tableau Blanc Interactif",
+        "etat": "disponible"
+    },
+    {
+        "id": 3,
+        "nom": "Climatiseur",
+        "etat": "disponible"
+    },
+    {
+        "id": 4,
+        "nom": "Ordinateurs",
+        "etat": "disponible"
+    },
+    {
+        "id": 5,
+        "nom": "Microphone",
+        "etat": "en_panne"
+    },
+    {
+        "id": 6,
+        "nom": "Cameras",
+        "etat": "maintenance"
+    },
+    {
+        "nom": "Tableau Noir",
+        "etat": "disponible",
+        "id": 7
+    },
+    {
+        "nom": "Tableau Noir",
+        "etat": "disponible",
+        "id": 8
+    },
+    {
+        "nom": "Tableau Noir",
+        "etat": "disponible",
+        "id": 9
+    },
+    {
+        "nom": "Tableau Noir",
+        "etat": "disponible",
+        "id": 10
+    },
+    {
+        "nom": "Tableau Noir",
+        "etat": "disponible",
+        "id": 11
+    },
+    {
+        "nom": "Tableau Noir",
+        "etat": "disponible",
+        "id": 12
+    }
+]

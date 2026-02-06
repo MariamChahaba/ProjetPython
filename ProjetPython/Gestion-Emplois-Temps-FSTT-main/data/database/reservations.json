@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "salle_id": 1,
+        "user_id": 2,
+        "equipements": [
+            1
+        ],
+        "type_reservation": "reunion",
+        "date": "2026-01-15",
+        "heure_debut": "10:00",
+        "heure_fin": "12:00",
+        "status": "approuve"
+    },
+    {
+        "id": 2,
+        "salle_id": 3,
+        "user_id": 3,
+        "equipements": [
+            1,
+            2
+        ],
+        "type_reservation": "examen",
+        "date": "2026-01-20",
+        "heure_debut": "08:00",
+        "heure_fin": "10:00",
+        "status": "approuve"
+    },
+    {
+        "id": 3,
+        "salle_id": 5,
+        "user_id": 4,
+        "equipements": [
+            4
+        ],
+        "type_reservation": "tp_supplementaire",
+        "date": "2026-01-18",
+        "heure_debut": "14:00",
+        "heure_fin": "16:00",
+        "status": "en_attente"
+    },
+    {
+        "id": 4,
+        "salle_id": 2,
+        "user_id": 2,
+        "equipements": [
+            1,
+            5
+        ],
+        "type_reservation": "conference",
+        "date": "2026-01-22",
+        "heure_debut": "09:00",
+        "heure_fin": "11:00",
+        "status": "en_attente"
+    },
+    {
+        "id": 5,
+        "salle_id": 7,
+        "user_id": 9,
+        "equipements": [
+            1,
+            7
+        ],
+        "type_reservation": "soutenance",
+        "date": "2026-01-25",
+        "heure_debut": "10:00",
+        "heure_fin": "12:00",
+        "status": "en_attente"
+    },
+    {
+        "id": 6,
+        "salle_id": 8,
+        "user_id": 10,
+        "equipements": [
+            1,
+            8
+        ],
+        "type_reservation": "soutenance",
+        "date": "2026-01-28",
+        "heure_debut": "14:00",
+        "heure_fin": "16:00",
+        "status": "en_attente"
+    },
+    {
+        "id": 7,
+        "salle_id": 9,
+        "user_id": 11,
+        "equipements": [
+            1,
+            9
+        ],
+        "type_reservation": "soutenance",
+        "date": "2026-01-30",
+        "heure_debut": "08:00",
+        "heure_fin": "10:00",
+        "status": "en_attente"
+    },
+    {
+        "id": 8,
+        "salle_id": 12,
+        "user_id": 14,
+        "equipements": [
+            1,
+            12
+        ],
+        "type_reservation": "soutenance",
+        "date": "2026-02-02",
+        "heure_debut": "16:00",
+        "heure_fin": "18:00",
+        "status": "en_attente"
+    },
+    {
+        "user_id": 2,
+        "salle_id": 1,
+        "date": "2026-05-05",
+        "heure_debut": "10:00",
+        "heure_fin": "12:00",
+        "type_reservation": "reunion",
+        "status": "en_attente",
+        "id": 9
+    }
+]

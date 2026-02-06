@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "prof_id": 2,
+        "jour": "lundi",
+        "debut": "14:00",
+        "fin": "18:00",
+        "motif": "Réunion externe"
+    },
+    {
+        "id": 2,
+        "prof_id": 3,
+        "jour": "mercredi",
+        "debut": "08:00",
+        "fin": "12:00",
+        "motif": "Formation"
+    },
+    {
+        "id": 3,
+        "prof_id": 4,
+        "jour": "vendredi",
+        "debut": "16:00",
+        "fin": "18:00",
+        "motif": "Rendez-vous médical"
+    }
+]

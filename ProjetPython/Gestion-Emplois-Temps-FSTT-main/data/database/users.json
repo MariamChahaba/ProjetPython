@@ -1,0 +1,140 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "email": "admin@university.com",
+        "password": "admin123",
+        "role": "admin",
+        "groupe_id": null
+    },
+    {
+        "id": 2,
+        "username": "prof_aziz",
+        "email": "aziz@university.com",
+        "password": "prof123",
+        "role": "professor",
+        "groupe_id": null
+    },
+    {
+        "id": 3,
+        "username": "prof_hamdi",
+        "email": "hamdi@university.com",
+        "password": "prof123",
+        "role": "professor",
+        "groupe_id": null
+    },
+    {
+        "id": 4,
+        "username": "prof_saidi",
+        "email": "saidi@university.com",
+        "password": "prof123",
+        "role": "professor",
+        "groupe_id": null
+    },
+    {
+        "id": 5,
+        "username": "etudiant_ahmed",
+        "email": "ahmed@student.com",
+        "password": "etud123",
+        "role": "student",
+        "groupe_id": 1
+    },
+    {
+        "id": 6,
+        "username": "etudiant_fatima",
+        "email": "fatima@student.com",
+        "password": "etud123",
+        "role": "student",
+        "groupe_id": 2
+    },
+    {
+        "id": 7,
+        "username": "etudiant_omar",
+        "email": "omar@student.com",
+        "password": "etud123",
+        "role": "student",
+        "groupe_id": 3
+    },
+    {
+        "id": 8,
+        "username": "etudiant_sara",
+        "email": "sara@student.com",
+        "password": "etud123",
+        "role": "student",
+        "groupe_id": 4
+    },
+    {
+        "username": "prof_nouveau",
+        "email": "nouveau@university.com",
+        "password": "pass123",
+        "role": "professor",
+        "groupe_id": null,
+        "id": 9
+    },
+    {
+        "username": "prof_nouveau",
+        "email": "nouveau@university.com",
+        "password": "pass123",
+        "role": "professor",
+        "groupe_id": null,
+        "id": 10
+    },
+    {
+        "username": "prof_nouveau",
+        "email": "nouveau@university.com",
+        "password": "pass123",
+        "role": "professor",
+        "groupe_id": null,
+        "id": 11
+    },
+    {
+        "username": "prof_nouveau",
+        "email": "nouveau@university.com",
+        "password": "pass123",
+        "role": "professor",
+        "groupe_id": null,
+        "id": 12
+    },
+    {
+        "username": "prof_nouveau",
+        "email": "nouveau@university.com",
+        "password": "pass123",
+        "role": "professor",
+        "groupe_id": null,
+        "id": 13
+    },
+    {
+        "username": "prof_nouveau",
+        "email": "nouveau@university.com",
+        "password": "pass123",
+        "role": "professor",
+        "groupe_id": null,
+        "id": 14
+    },
+    {
+        "username": "jdoe",
+        "role": "professor",
+        "name": "John Doe",
+        "id": 15
+    },
+    {
+        "username": "jdoe",
+        "role": "professor",
+        "name": "John Doe",
+        "id": 16
+    },
+    {
+        "username": "aziz mestoutfi",
+        "email": "mestouti@gmail.com",
+        "role": "professor",
+        "name": "John Doe",
+        "id": 17
+    },
+    {
+        "username": "aziz mestoutfi",
+        "email": "mestouti@gmail.com",
+        "role": "professor",
+        "name": "John Doe",
+        "id": 18
+    }
+]

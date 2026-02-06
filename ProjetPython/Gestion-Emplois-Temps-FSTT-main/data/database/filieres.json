@@ -1,0 +1,111 @@
+[
+    {
+        "id": 1,
+        "nom": "Analytique des Données",
+        "annees": 3,
+        "profs": [
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 2,
+        "nom": "IDAI",
+        "annees": 3,
+        "profs": [
+            3,
+            4
+        ]
+    },
+    {
+        "id": 3,
+        "nom": "SSD",
+        "annees": 3,
+        "profs": [
+            2,
+            4
+        ]
+    },
+    {
+        "id": 4,
+        "nom": "Génie Civil",
+        "annees": 3,
+        "profs": [
+            2,
+            4
+        ]
+    },
+    {
+        "id": 5,
+        "nom": "Energies Renouvelables",
+        "annees": 3,
+        "profs": [
+            2,
+            4
+        ]
+    },
+    {
+        "id": 6,
+        "nom": "Biotechnologies",
+        "annees": 3,
+        "profs": [
+            2,
+            4
+        ]
+    },
+    {
+        "id": 7,
+        "nom": "Génie des Procédés",
+        "annees": 3,
+        "profs": [
+            2,
+            4
+        ]
+    },
+    {
+        "id": 8,
+        "nom": "Génie Electrique",
+        "annees": 3,
+        "profs": [
+            2,
+            4
+        ]
+    },
+    {
+        "id": 9,
+        "nom": "MID",
+        "annees": 3,
+        "profs": [
+            2,
+            3
+        ]
+    },
+    {
+        "id": 10,
+        "nom": "Techniques Analyses Chimiques",
+        "annees": 3,
+        "profs": [
+            2,
+            4
+        ]
+    },
+    {
+        "id": 11,
+        "nom": "RRN",
+        "annees": 3,
+        "profs": [
+            2,
+            4
+        ]
+    },
+    {
+        "id": 12,
+        "nom": "Génie Industriel",
+        "annees": 3,
+        "profs": [
+            2,
+            4
+        ]
+    }
+]

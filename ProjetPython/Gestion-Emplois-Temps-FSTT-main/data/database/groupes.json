@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "nom": "LST Analytique G1",
+        "filiere_id": 1,
+        "effectif": 30
+    },
+    {
+        "id": 2,
+        "nom": "LST IDAI G1",
+        "filiere_id": 2,
+        "effectif": 30
+    },
+    {
+        "id": 3,
+        "nom": "LST SSD G1",
+        "filiere_id": 3,
+        "effectif": 30
+    },
+    {
+        "id": 4,
+        "nom": "LST Génie Civil G1",
+        "filiere_id": 4,
+        "effectif": 35
+    },
+    {
+        "id": 5,
+        "nom": "LST Energies Renouvelables G1",
+        "filiere_id": 5,
+        "effectif": 30
+    },
+    {
+        "id": 6,
+        "nom": "LST Biotechnologies G1",
+        "filiere_id": 6,
+        "effectif": 40
+    },
+    {
+        "id": 7,
+        "nom": "LST Génie Procédés G1",
+        "filiere_id": 7,
+        "effectif": 30
+    },
+    {
+        "id": 8,
+        "nom": "LST Génie Electrique G1",
+        "filiere_id": 8,
+        "effectif": 35
+    },
+    {
+        "id": 9,
+        "nom": "LST MID G1",
+        "filiere_id": 9,
+        "effectif": 30
+    },
+    {
+        "id": 10,
+        "nom": "LST TAC G1",
+        "filiere_id": 10,
+        "effectif": 25
+    },
+    {
+        "id": 11,
+        "nom": "LST RRN G1",
+        "filiere_id": 11,
+        "effectif": 25
+    },
+    {
+        "id": 12,
+        "nom": "LST Génie Industriel G1",
+        "filiere_id": 12,
+        "effectif": 35
+    }
+]
